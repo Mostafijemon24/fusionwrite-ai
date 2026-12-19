@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="FusionWrite AI — AI content writing for WordPress" width="100%">
+  <img src=".github/assets/banner.jpg" alt="FusionWrite AI — AI content writing for WordPress" width="100%">
 </p>
 
 <h1 align="center">FusionWrite AI</h1>
